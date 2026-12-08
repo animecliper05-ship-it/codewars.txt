@@ -28,3 +28,18 @@ print(book.author)
 ```
 
 
+
+# 3
+
+```python
+class Student:
+    def __init__(self):
+        self.name = "Алексей"
+        self.course = 2
+
+student = Student()
+
+print(student.name)
+print(student.course)
+```
+
