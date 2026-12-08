@@ -1,5 +1,6 @@
-# Задача 1
+# 1
 
+```python
 class Car:
     def __init__(self):
         self.brand = "Toyota"
@@ -9,4 +10,5 @@ car = Car()
 
 print(car.brand)
 print(car.year)
+```
 
