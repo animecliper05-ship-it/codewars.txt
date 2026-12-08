@@ -58,3 +58,33 @@ print(laptop.brand)
 print(laptop.ram)
 ```
 
+
+# 4
+
+```python
+class Laptop:
+    def __init__(self):
+        self.brand = "ASUS"
+        self.ram = 16
+
+laptop = Laptop()
+
+print(laptop.brand)
+print(laptop.ram)
+```
+
+
+# 5
+
+```python
+class Movie:
+    def __init__(self):
+        self.title = "Интерстеллар"
+        self.rating = 8.6
+
+movie = Movie()
+
+print(movie.title)
+print(movie.rating)
+```
+
