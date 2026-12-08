@@ -1,4 +1,4 @@
-Задача 1
+# Задача 1
 
 class Car:
     def __init__(self):
