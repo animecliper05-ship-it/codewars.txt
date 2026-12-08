@@ -43,3 +43,18 @@ print(student.name)
 print(student.course)
 ```
 
+
+# 4
+
+```python
+class Laptop:
+    def __init__(self):
+        self.brand = "ASUS"
+        self.ram = 16
+
+laptop = Laptop()
+
+print(laptop.brand)
+print(laptop.ram)
+```
+
